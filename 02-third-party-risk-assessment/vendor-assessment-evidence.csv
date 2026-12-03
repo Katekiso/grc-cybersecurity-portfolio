@@ -1,0 +1,22 @@
+
+Evidence_ID,Control_Area,Evidence_Requested,Related_Question_ID,Simulated_Evidence_Status,Validation_Status,Analyst_Comments
+EV-001,Security Governance,Approved information security policy,GOV-01,Received,Pending Review,Policy received but approval and review date require validation
+EV-002,Security Governance,Organizational security structure,GOV-02,Received,Pending Review,Security responsibilities require confirmation
+EV-003,Security Governance,Recent cybersecurity risk assessment,GOV-03,Partially Received,Pending Review,Available documentation does not establish complete assessment coverage
+EV-004,Security Awareness,Employee security awareness training records,GOV-04,Received,Pending Review,Training coverage and completion dates require validation
+EV-005,Identity and Access Management,IAM policy and privileged account configuration evidence,IAM-01,Received,Pending Review,MFA implementation requires technical scope verification
+EV-006,Identity and Access Management,Role-based access control matrix,IAM-02,Received,Pending Review,Role assignments and least privilege require validation
+EV-007,Identity and Access Management,Recent periodic access review records,IAM-03,Partially Received,Pending Review,Access review evidence is incomplete
+EV-008,Identity and Access Management,Privileged access monitoring logs,IAM-05,Partially Received,Pending Review,Monitoring coverage and alerting effectiveness require validation
+EV-009,Data Protection,Encryption at rest policy and configuration evidence,DAT-01,Received,Pending Review,Actual storage encryption configuration requires verification
+EV-010,Data Protection,Encryption in transit standards and configuration,DAT-02,Received,Pending Review,Approved protocols and system coverage require verification
+EV-011,Data Protection,Data retention and secure disposal policy,DAT-03,Partially Received,Pending Review,Data deletion procedures and backup treatment require clarification
+EV-012,Vulnerability Management,Recent vulnerability assessment summary,VUL-01,Received,Pending Review,Scope and assessment date require validation
+EV-013,Vulnerability Management,Vulnerability remediation records and service timelines,VUL-02,Partially Received,Pending Review,Remediation timelines and overdue findings require clarification
+EV-014,Incident Response,Documented incident response plan,INC-01,Received,Pending Review,Plan approval and review date require validation
+EV-015,Incident Response,Incident response exercise results,INC-03,Partially Received,Pending Review,Exercise frequency and remediation actions require validation
+EV-016,Business Continuity,Backup and recovery testing reports,BCP-03,Partially Received,Pending Review,Recovery test results and coverage require further review
+EV-017,Fourth-Party Risk,Current subcontractor inventory,TPR-01,Not Provided,Not Validated,Vendor reports that no formal subcontractor inventory is maintained
+EV-018,Fourth-Party Risk,Subcontractor cybersecurity assessment procedures,TPR-02,Partially Received,Pending Review,Subcontractor assessment coverage requires clarification
+EV-019,Independent Assurance,Recent SOC 2 Type II report or equivalent,ASS-01,Not Provided,Not Validated,Independent security assurance evidence has not been supplied
+EV-020,Security Control Management,Security control deficiency and remediation records,ASS-02,Partially Received,Pending Review,Evidence of remediation tracking requires further validation
