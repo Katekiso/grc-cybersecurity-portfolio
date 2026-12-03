@@ -1,0 +1,21 @@
+Risk_ID,Risk_Title,NIST_CSF_Function,Function_ID,NIST_CSF_Category,Category_ID,Mapping_Rationale
+RISK-001,Insufficient privileged activity monitoring,Detect,DE,Continuous Monitoring,DE.CM,Monitoring privileged activity helps identify potentially unauthorized or suspicious access and changes.
+RISK-001,Insufficient privileged activity monitoring,Protect,PR,Identity Management Authentication and Access Control,PR.AA,Privileged access controls help restrict and govern administrative access.
+RISK-002,Inadequate periodic access reviews,Protect,PR,Identity Management Authentication and Access Control,PR.AA,Periodic access reviews help confirm that user permissions remain appropriate.
+RISK-003,Inadequate vulnerability management,Identify,ID,Risk Assessment,ID.RA,Vulnerability identification and assessment support the evaluation of technology-related risks.
+RISK-003,Inadequate vulnerability management,Protect,PR,Platform Security,PR.PS,Vulnerability remediation supports secure maintenance and protection of technology platforms.
+RISK-004,Insufficient incident response preparedness,Respond,RS,Incident Management,RS.MA,Incident response planning and exercises support coordinated incident management.
+RISK-004,Insufficient incident response preparedness,Respond,RS,Incident Response Reporting and Communication,RS.CO,Incident communication procedures support timely reporting and coordination.
+RISK-005,Insufficient backup and recovery testing,Recover,RC,Incident Recovery Plan Execution,RC.RP,Backup restoration testing helps establish whether recovery procedures can be executed.
+RISK-005,Insufficient backup and recovery testing,Protect,PR,Technology Infrastructure Resilience,PR.IR,Resilient infrastructure and recovery capabilities support service continuity.
+RISK-006,Incomplete subcontractor inventory,Govern,GV,Cybersecurity Supply Chain Risk Management,GV.SC,Maintaining a subcontractor inventory supports visibility into the vendor's supply chain.
+RISK-006,Incomplete subcontractor inventory,Identify,ID,Asset Management,ID.AM,Identifying relevant external service providers and dependencies supports asset and relationship visibility.
+RISK-007,Insufficient subcontractor due diligence,Govern,GV,Cybersecurity Supply Chain Risk Management,GV.SC,Due diligence supports the assessment and management of cybersecurity risks associated with third parties.
+RISK-008,Insufficient independent security assurance,Govern,GV,Oversight,GV.OV,Independent assurance supports oversight of vendor cybersecurity risk and control performance.
+RISK-008,Insufficient independent security assurance,Govern,GV,Cybersecurity Supply Chain Risk Management,GV.SC,Independent review provides evidence to support third-party risk oversight.
+RISK-009,Inadequate data retention and secure disposal,Protect,PR,Data Security,PR.DS,Retention and secure disposal requirements help protect sensitive information throughout its lifecycle.
+RISK-009,Inadequate data retention and secure disposal,Govern,GV,Policy,GV.PO,Documented data handling and disposal requirements support consistent policy governance.
+RISK-010,Inadequate security policy governance,Govern,GV,Policy,GV.PO,Approved and maintained security policies establish expectations for cybersecurity practices.
+RISK-010,Inadequate security policy governance,Govern,GV,Oversight,GV.OV,Governance oversight supports policy review and accountability.
+RISK-011,Insufficient encryption at rest,Protect,PR,Data Security,PR.DS,Encryption at rest protects stored sensitive information against unauthorized disclosure.
+RISK-012,Insufficient encryption in transit,Protect,PR,Data Security,PR.DS,Encryption in transit protects sensitive information while it is transmitted between systems.
